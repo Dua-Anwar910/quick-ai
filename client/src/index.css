@@ -1,0 +1,28 @@
+@import "tailwindcss";
+*{
+  font-family: sans-serif;
+}
+.my{
+  font-weight: 1000;
+  font-size: 30px;
+}
+.para{
+  color: grey;
+  font-size: small;
+}
+.herobtn{
+  display: flex;
+  justify-content: center;
+
+}
+.btn{
+  background-color: rgb(78, 78, 245);
+  gap: 4;
+  margin: 10px;
+  color: white;
+  padding: 8px;
+  border-radius: 10px;
+}
+.reset-tw, .reset-tw *{
+  all: revert !important;
+}
